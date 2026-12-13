@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "vcaddon",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": ["${mod_authors}"],
+  "license": "MIT",
+  "icon": "assets/template/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.example.addon.AddonTemplate"]
+  },
+  "mixins": ["addon-template.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "meteor": ">=26.1.2"
+  }
+}
